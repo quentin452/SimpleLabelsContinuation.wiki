@@ -1,0 +1,1 @@
+[Fix ClassCastException: TileLabel cannot be cast to IDeepStorageUnit](https://github.com/quentin452/SimpleLabelsContinuation/commit/869aee603569ac393933b2b1fe021ce66af5f55e)
